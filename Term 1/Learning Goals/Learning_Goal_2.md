@@ -71,37 +71,37 @@ How I will learn it: I will use academic research papers, case studies, official
 
 ## 4. Who or what do you need?
 
-Project teammates: Discuss potential ethical risks in our Big Project chatbot and collaborate on identifying practical improvements.
+-Project teammates: Discuss potential ethical risks in our Big Project chatbot and collaborate on identifying practical improvements.
 
-Project supervisor: Receive feedback on my evaluation framework and the relevance of the selected ethical criteria
+-Project supervisor: Receive feedback on my evaluation framework and the relevance of the selected ethical criteria
 
 **Tools & software:**
 
-Python for small-scale experiments or demonstrations of AI bias and fairness where applicable.
+1.Python for small-scale experiments or demonstrations of AI bias and fairness where applicable.
 
-Jupyter Notebook or Google Colab for practical exploration.
+2.Jupyter Notebook or Google Colab for practical exploration.
 
-Spreadsheet software for recording and comparing ethical evaluation results.
+3.Spreadsheet software for recording and comparing ethical evaluation results.
 
-GitHub for documenting my evaluation framework and portfolio evidence.
+4.GitHub for documenting my evaluation framework and portfolio evidence.
 
-Research and academic resources such as Google Scholar.
+5.Research and academic resources such as Google Scholar.
 
 **Data & resources:**
 
-EU AI Act and relevant European Commission resources.
+*EU AI Act and relevant European Commission resources.
 
-UNESCO Recommendation on the Ethics of Artificial Intelligence.
+*UNESCO Recommendation on the Ethics of Artificial Intelligence.
 
-OECD AI Principles.
+*OECD AI Principles.
 
-GDPR documentation and European data protection guidelines.
+*GDPR documentation and European data protection guidelines.
 
-Academic research papers on algorithmic bias, fairness, explainable AI and sustainable AI.
+*Academic research papers on algorithmic bias, fairness, explainable AI and sustainable AI.
 
-Real-world case studies involving AI-related discrimination, privacy violations and harmful applications.
+*Real-world case studies involving AI-related discrimination, privacy violations and harmful applications.
 
-Documentation and test scenarios from our Project chatbot.
+*Documentation and test scenarios from our Project chatbot.
 
 **Possible obstacles, and what I will do about them:**
 
@@ -128,28 +128,20 @@ What is done by then
 
 Deadline
 
-1
-
+1.
 Research responsible AI principles and identify the three real-world AI applications to evaluate.
-
 December 11, 2026
 
-2
-
+2.
 Complete research on fairness, bias, privacy, transparency, accountability and sustainable AI. Draft the Responsible AI evaluation framework.
-
 December 18, 2026
 
-3
-
+3.
 Evaluate three real-world AI applications and apply the framework to our Big Project chatbot. Document identified risks and potential improvements.
-
 December 28, 2026
 
-4
-
+4.
 Finalise the evaluation framework, comparative analysis, recommendations and personal reflection for my portfolio.
-
 January 11, 2027
 
 ### Gantt chart
