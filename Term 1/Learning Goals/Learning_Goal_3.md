@@ -1,7 +1,7 @@
 # Learning Goal 3
 
 **Title:**
-_A short, concrete name for this goal._
+Developing Applied Data Analytics and Geospatial Intelligence for European Urban Mobility
 
 ---
 
