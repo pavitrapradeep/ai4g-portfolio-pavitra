@@ -262,25 +262,28 @@ _Replace the example below with your own. See [GANTT_CHART_GUIDE.md](GANTT_CHART
 GitHub renders this automatically - you do not need any extra software._
 
 ```mermaid
+%%{init: {'theme': 'dark', 'gantt': {'fontSize': 12, 'barHeight': 26, 'barGap': 6, 'leftPadding': 90, 'sectionFontSize': 12}}}%%
 gantt
     title European Public Transport Analytics - Learning Goal
     dateFormat YYYY-MM-DD
     axisFormat %d %b
     inclusiveEndDates
+    todayMarker off
 
-    section Research and Data
-    Research and data collection   :a1, 2026-12-03, 2026-12-08
-    Data preprocessing             :a2, 2026-12-09, 2026-12-11
-    Exploratory data analysis      :a3, 2026-12-12, 2026-12-13
+    section Research
+    Data collection      :a1, 2026-12-03, 2026-12-08
+    Preprocessing        :a2, 2026-12-09, 2026-12-11
+    EDA                  :a3, 2026-12-12, 2026-12-13
 
     section Analysis
-    Statistical analysis           :a4, 2026-12-14, 2026-12-17
-    Geospatial analysis            :a5, 2026-12-15, 2026-12-18
-    Transport network analysis     :a6, 2026-12-17, 2026-12-19
+    Statistics           :a4, 2026-12-14, 2026-12-17
+    Geospatial           :a5, 2026-12-15, 2026-12-18
+    Network              :a6, 2026-12-17, 2026-12-19
 
-    section Finalisation
-    Visualisation and dashboard    :a7, 2026-12-20, 2026-12-22
-    Testing and evaluation         :a8, 2026-12-23, 2026-12-24
+    section Final
+    Dashboard            :a7, 2026-12-20, 2026-12-22
+    Testing              :a8, 2026-12-23, 2026-12-24
+```
 ```
 
 ---
