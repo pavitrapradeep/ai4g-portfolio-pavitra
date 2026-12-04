@@ -1,7 +1,7 @@
 # Learning Goal 1
 
 **Title:**
-_A short, concrete name for this goal._
+Design and Development of a Multilingual Retrieval-Augmented Generation (RAG)
 
 ---
 
