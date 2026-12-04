@@ -173,29 +173,32 @@ _Replace the example below with your own. See [GANTT_CHART_GUIDE.md](GANTT_CHART
 GitHub renders this automatically - you do not need any extra software._
 
 ```mermaid
+%%{init: {'theme': 'dark', 'gantt': {'fontSize': 11, 'barHeight': 26, 'barGap': 6, 'leftPadding': 100, 'sectionFontSize': 12}}}%%
 gantt
     title RAG Pipeline Development Timeline
     dateFormat YYYY-MM-DD
     axisFormat %b %d
+    inclusiveEndDates
+    todayMarker off
 
-    section Data Preparation
-    Collect official Hague sources       :a1, 2026-12-03, 2026-12-08
-    Prepare 20 questions and scoring     :a2, 2026-12-06, 2026-12-11
+    section Data Prep
+    Sources            :a1, 2026-12-03, 2026-12-08
+    Questions          :a2, 2026-12-06, 2026-12-11
 
-    section Retrieval Development
-    Document cleaning and chunking      :b1, 2026-12-12, 2026-12-15
-    BM25 retrieval implementation       :b2, 2026-12-15, 2026-12-18
-    Embedding and vector retrieval      :b3, 2026-12-19, 2026-12-24
-    LLM integration and generation      :b4, 2026-12-24, 2026-12-28
+    section Retrieval
+    Chunking           :b1, 2026-12-12, 2026-12-15
+    BM25               :b2, 2026-12-15, 2026-12-18
+    Embeddings         :b3, 2026-12-19, 2026-12-24
+    LLM                :b4, 2026-12-24, 2026-12-28
 
-    section Evaluation and Optimisation
-    Baseline evaluation                 :c1, 2026-12-28, 2026-12-30
-    Optimisation round 1                :c2, 2026-12-30, 2027-01-03
-    Optimisation round 2                :c3, 2027-01-04, 2027-01-07
+    section Evaluation
+    Baseline           :c1, 2026-12-28, 2026-12-30
+    Optimise 1         :c2, 2026-12-30, 2027-01-03
+    Optimise 2         :c3, 2027-01-04, 2027-01-07
 
-    section Final Documentation
-    Failure analysis and comparison     :d1, 2027-01-07, 2027-01-09
-    Final documentation and reflection  :d2, 2027-01-09, 2027-01-11
+    section Final Docs
+    Analysis           :d1, 2027-01-07, 2027-01-09
+    Docs               :d2, 2027-01-09, 2027-01-11
 ```
 
 ---
