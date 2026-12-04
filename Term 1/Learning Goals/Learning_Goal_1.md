@@ -160,32 +160,12 @@ Start date: December 3, 2026 (upon approval)
 Milestone
 
 What is done by then
-
-Deadline
-
-1
-
-Three official sources collected, 20 benchmark questions prepared and evaluation criteria finalised.
-
-December 11, 2026
-
-2
-
-Document-processing, text chunking and BM25 keyword retrieval implemented and tested.
-
-December 18, 2026
-
-3
-
-Embedding-based retrieval and LLM integration completed. Baseline evaluation results recorded for both retrieval methods.
-
-December 28, 2026
-
-4
-
-Two optimisation rounds completed. Final comparison table, failure analysis and portfolio documentation finished.
-
-January 11, 2027
+| Milestone | What is done by then | Deadline |
+|---|---|---|
+| 1 | Three official sources collected, 20 benchmark questions prepared and evaluation criteria finalised | 11 December 2026 |
+| 2 | Document-processing, text chunking and BM25 keyword retrieval implemented and tested | 18 December 2026 |
+| 3 | Embedding-based retrieval and LLM integration completed. Baseline evaluation results recorded for both retrieval methods | 28 December 2026 |
+| 4 | Two optimisation rounds completed. Final comparison table, failure analysis and portfolio documentation finished | 11 January 2027 |
 
 ### Gantt chart
 
