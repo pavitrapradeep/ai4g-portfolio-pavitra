@@ -106,7 +106,7 @@ I will learn this in three layers: structured courses for the theory, hands-on b
 - **Benjamin:** code reviews, technical feedback and suggestions for improving the implementation.
 - **Sandra:** coordination on the official Hague documents to ensure that the RAG pipeline uses the same source collection as the project.
 - **Project supervisor (Rik Boss):** guidance, feedback and validation of the learning process.
-- **One group member:** independent review of five benchmark questions and answers.
+
 
 **Courses and learning resources:**
 
